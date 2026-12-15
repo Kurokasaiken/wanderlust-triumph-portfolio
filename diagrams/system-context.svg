@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#9c875e"/></marker></defs><style>
+text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#e9e2d2}
+.small{font-size:12px}.label{font-size:15px;font-weight:650}.title{font-size:21px;font-weight:750}.muted{fill:#a9a093}.box{fill:#171c22;stroke:#7a6a4d;stroke-width:1.4;rx:12}.soft{fill:#222930;stroke:#49545e;stroke-width:1.2;rx:10}.accent{fill:#2d2418;stroke:#c69b55;stroke-width:1.5;rx:12}.line{stroke:#9c875e;stroke-width:2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:5 5}.zone{fill:none;stroke:#3c4650;stroke-width:1.2;stroke-dasharray:6 6;rx:18}
+</style>
+<rect width="1200" height="720" fill="#101419"/>
+<text x="48" y="52" class="title">Wanderlust: Triumph — system context</text>
+<text x="48" y="78" class="small muted">Simplified portfolio diagram. It omits proprietary parameters, content catalogs and production implementation details.</text>
+
+<rect x="45" y="115" width="1095" height="535" class="zone"/>
+<text x="65" y="145" class="small muted">application boundary</text>
+
+<rect x="70" y="185" width="180" height="88" class="accent"/>
+<text x="100" y="220" class="label">Player</text>
+<text x="91" y="245" class="small muted">decisions, orders,</text>
+<text x="98" y="263" class="small muted">party preparation</text>
+
+<rect x="330" y="170" width="260" height="118" class="box"/>
+<text x="365" y="204" class="label">React application shell</text>
+<text x="355" y="230" class="small">HUD · panels · quest UI</text>
+<text x="355" y="250" class="small">settings · localization</text>
+<text x="355" y="270" class="small muted">React 19 / TypeScript</text>
+
+<rect x="330" y="355" width="260" height="112" class="box"/>
+<text x="360" y="389" class="label">Shared state orchestration</text>
+<text x="352" y="415" class="small">Zustand stores · selectors</text>
+<text x="352" y="435" class="small">session bridges · UI state</text>
+<text x="352" y="455" class="small muted">config-first boundaries</text>
+
+<rect x="680" y="135" width="205" height="110" class="box"/>
+<text x="710" y="170" class="label">Simulation systems</text>
+<text x="704" y="196" class="small">quests · time · jobs</text>
+<text x="704" y="216" class="small">economy · combat tools</text>
+<text x="704" y="236" class="small muted">rules kept private</text>
+
+<rect x="930" y="135" width="185" height="110" class="box"/>
+<text x="966" y="170" class="label">Validation</text>
+<text x="958" y="196" class="small">unit / component</text>
+<text x="958" y="216" class="small">Monte Carlo / probes</text>
+<text x="958" y="236" class="small muted">Vitest · Playwright</text>
+
+<rect x="680" y="315" width="205" height="112" class="box"/>
+<text x="708" y="350" class="label">World renderer</text>
+<text x="704" y="376" class="small">PixiJS 8 / WebGL</text>
+<text x="704" y="396" class="small">layers · camera · boot</text>
+<text x="704" y="416" class="small muted">runtime witnesses</text>
+
+<rect x="930" y="315" width="185" height="112" class="box"/>
+<text x="965" y="350" class="label">Persistence</text>
+<text x="956" y="376" class="small">versioned envelopes</text>
+<text x="956" y="396" class="small">schema · checksum</text>
+<text x="956" y="416" class="small muted">async storage</text>
+
+<rect x="680" y="500" width="435" height="92" class="soft"/>
+<text x="714" y="535" class="label">Configuration and content boundary</text>
+<text x="704" y="560" class="small">typed config · schemas · localization · skins</text>
+<text x="704" y="580" class="small muted">complete proprietary tables/content are not in the public portfolio</text>
+
+<path d="M250 229 L330 229" class="line"/>
+<path d="M460 288 L460 355" class="line"/>
+<path d="M590 229 L680 190" class="line"/>
+<path d="M590 411 L680 371" class="line"/>
+<path d="M590 411 L680 546" class="line"/>
+<path d="M885 190 L930 190" class="line dash"/>
+<path d="M885 371 L930 371" class="line"/>
+<path d="M782 245 L782 315" class="line"/>
+<path d="M1022 245 L1022 315" class="line dash"/>
+</svg>

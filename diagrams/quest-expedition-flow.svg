@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#9c875e"/></marker></defs><style>
+text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#e9e2d2}
+.small{font-size:12px}.label{font-size:15px;font-weight:650}.title{font-size:21px;font-weight:750}.muted{fill:#a9a093}.box{fill:#171c22;stroke:#7a6a4d;stroke-width:1.4;rx:12}.soft{fill:#222930;stroke:#49545e;stroke-width:1.2;rx:10}.accent{fill:#2d2418;stroke:#c69b55;stroke-width:1.5;rx:12}.line{stroke:#9c875e;stroke-width:2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:5 5}.zone{fill:none;stroke:#3c4650;stroke-width:1.2;stroke-dasharray:6 6;rx:18}
+</style>
+<rect width="1200" height="650" fill="#101419"/>
+<text x="48" y="52" class="title">Quest expedition — high-level flow</text>
+<text x="48" y="78" class="small muted">Sanitized flow. Event scripts, rewards and probability tables are intentionally omitted.</text>
+
+<rect x="58" y="145" width="170" height="88" class="accent"/>
+<text x="90" y="180" class="label">Offer</text>
+<text x="82" y="205" class="small">visible risk context</text>
+
+<rect x="285" y="145" width="190" height="88" class="box"/>
+<text x="319" y="180" class="label">Prepare</text>
+<text x="310" y="205" class="small">party · loadout · forecast</text>
+
+<rect x="535" y="145" width="170" height="88" class="box"/>
+<text x="573" y="180" class="label">Travel</text>
+<text x="565" y="205" class="small">time · route · pressure</text>
+
+<rect x="765" y="145" width="175" height="88" class="box"/>
+<text x="800" y="180" class="label">Encounter</text>
+<text x="793" y="205" class="small">authored situation</text>
+
+<rect x="990" y="145" width="150" height="88" class="box"/>
+<text x="1025" y="180" class="label">Choice</text>
+<text x="1015" y="205" class="small">branch / retreat</text>
+
+<rect x="535" y="330" width="170" height="94" class="box"/>
+<text x="570" y="365" class="label">Resolution</text>
+<text x="558" y="390" class="small">seeded stochastic run</text>
+<text x="558" y="410" class="small muted">exact forecast upstream</text>
+
+<rect x="765" y="330" width="175" height="94" class="box"/>
+<text x="795" y="365" class="label">Consequences</text>
+<text x="792" y="390" class="small">wounds · fatigue</text>
+<text x="792" y="410" class="small">death · rewards</text>
+
+<rect x="990" y="330" width="150" height="94" class="box"/>
+<text x="1024" y="365" class="label">Report</text>
+<text x="1018" y="390" class="small">memory · return</text>
+
+<rect x="285" y="330" width="190" height="94" class="soft"/>
+<text x="319" y="365" class="label">Settlement state</text>
+<text x="312" y="390" class="small">roster · resources</text>
+<text x="312" y="410" class="small muted">validated snapshots</text>
+
+<path d="M228 189 L285 189" class="line"/>
+<path d="M475 189 L535 189" class="line"/>
+<path d="M705 189 L765 189" class="line"/>
+<path d="M940 189 L990 189" class="line"/>
+<path d="M1065 233 C1065 285 735 285 680 330" class="line"/>
+<path d="M705 377 L765 377" class="line"/>
+<path d="M940 377 L990 377" class="line"/>
+<path d="M990 400 C820 505 520 500 455 424" class="line dash"/>
+<path d="M475 377 L535 377" class="line"/>
+<path d="M1065 424 C1065 520 700 520 620 424" class="line dash"/>
+
+<text x="548" y="590" class="small muted">The same conceptual model supports play, counterfactual simulation and test validation.</text>
+</svg>

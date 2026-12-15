@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#9c875e"/></marker></defs><style>
+text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#e9e2d2}
+.small{font-size:12px}.label{font-size:15px;font-weight:650}.title{font-size:21px;font-weight:750}.muted{fill:#a9a093}.box{fill:#171c22;stroke:#7a6a4d;stroke-width:1.4;rx:12}.soft{fill:#222930;stroke:#49545e;stroke-width:1.2;rx:10}.accent{fill:#2d2418;stroke:#c69b55;stroke-width:1.5;rx:12}.line{stroke:#9c875e;stroke-width:2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:5 5}.zone{fill:none;stroke:#3c4650;stroke-width:1.2;stroke-dasharray:6 6;rx:18}
+</style>
+<rect width="1200" height="610" fill="#101419"/>
+<text x="48" y="52" class="title">Persistence envelope — simplified contract</text>
+<text x="48" y="78" class="small muted">Illustrative shape only; production schemas and payload fields are not disclosed.</text>
+
+<rect x="75" y="130" width="230" height="120" class="accent"/>
+<text x="126" y="168" class="label">Game state</text>
+<text x="104" y="194" class="small">roster · world · clocks</text>
+<text x="104" y="214" class="small muted">domain objects</text>
+
+<rect x="380" y="110" width="330" height="165" class="box"/>
+<text x="425" y="145" class="label">Serialize into envelope</text>
+<text x="408" y="176" class="small">schema version</text>
+<text x="408" y="198" class="small">payload</text>
+<text x="408" y="220" class="small">metadata</text>
+<text x="408" y="242" class="small">integrity checksum</text>
+
+<rect x="790" y="110" width="300" height="165" class="box"/>
+<text x="842" y="145" class="label">Storage adapter</text>
+<text x="820" y="176" class="small">browser fallback</text>
+<text x="820" y="198" class="small">desktop filesystem path</text>
+<text x="820" y="220" class="small muted">async boundary</text>
+
+<rect x="380" y="360" width="330" height="150" class="soft"/>
+<text x="425" y="395" class="label">Load + validate</text>
+<text x="408" y="426" class="small">parse schema</text>
+<text x="408" y="448" class="small">verify integrity</text>
+<text x="408" y="470" class="small">migrate if needed</text>
+<text x="408" y="492" class="small">reject corrupted data</text>
+
+<rect x="75" y="370" width="230" height="120" class="accent"/>
+<text x="116" y="408" class="label">Recovered state</text>
+<text x="104" y="434" class="small">safe domain input</text>
+<text x="104" y="454" class="small muted">no silent corruption</text>
+
+<path d="M305 190 L380 190" class="line"/>
+<path d="M710 190 L790 190" class="line"/>
+<path d="M940 275 C940 470 760 435 710 435" class="line"/>
+<path d="M380 435 L305 430" class="line"/>
+</svg>
