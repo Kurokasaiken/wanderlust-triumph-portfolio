@@ -33,6 +33,20 @@ quest execution, persistence infrastructure and a combat/balancing laboratory.
 It is **not yet a complete commercial game loop**: building economy, hero
 equipment depth, broader content and release polish remain in progress.
 
+## Developed with Mind Weaver
+
+Wanderlust: Triumph is a real-world application of
+[Mind Weaver](https://github.com/Kurokasaiken/mind-weaver), Fausto Boni's
+human-in-the-loop AI orchestration workflow. Product direction, game design,
+requirements clarification, architectural decisions, agent implementation and
+validation run through clarification and multi-AI deliberation first, explicit
+human approval before execution, and persistent evidence afterwards.
+
+This is not a controlled benchmark, and not every task used every Mind Weaver
+component. The public Mind Weaver edition is sanitized and does not expose the
+entire private implementation used here. For players: this section is about
+how the game is directed and validated — the game itself is presented above.
+
 ## Selected current screens
 
 ![Village management screen, current development build](media/screenshots/village-screen-current.jpg)
